@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- values-iw (not values-he): Android 4.4 only resolves the legacy "iw" code for Hebrew;
+     newer Android versions map "he" to "iw" too, so this folder works on both devices. -->
+<resources>
+    <string name="w2q_diag_no_bt">אין מתאם בלוטות\' במכשיר</string>
+    <string name="w2q_diag_bt_on">בלוטות\' פועל</string>
+    <string name="w2q_diag_bt_off">בלוטות\' כבוי – יש להפעיל</string>
+    <string name="w2q_diag_perm_missing">חסרה הרשאה: %1$s</string>
+    <string name="w2q_diag_perms_ok">כל ההרשאות ניתנו</string>
+    <string name="w2q_diag_identity">המכשיר הזה: %1$s (%2$s)</string>
+    <string name="w2q_diag_identity_name">המכשיר הזה: %1$s</string>
+    <string name="w2q_diag_discoverable">גלוי למכשירים קרובים</string>
+    <string name="w2q_diag_not_discoverable">לא גלוי – לחץ \"הפוך לגלוי\" לפני החיבור הראשון</string>
+    <string name="w2q_diag_bonded">מכשירים מותאמים: %1$d</string>
+    <string name="w2q_diag_discovering">סריקה פעילה – מאטה חיבורים</string>
+    <string name="w2q_diag_storage">אחסון פנוי: %1$s</string>
+    <string name="w2q_diag_storage_unmounted">האחסון לא מחובר (מצב USB?) – הקבצים יישמרו בתיקייה פרטית</string>
+    <string name="w2q_diag_power_save">חיסכון בסוללה פעיל – הבלוטות\' עלול להיות מוגבל או שהאפליקציה תיסגר</string>
+    <string name="w2q_diag_battery_opt">אופטימיזציית סוללה פעילה – העברה ארוכה עלולה להיעצר כשהמסך כבוי</string>
+    <string name="w2q_diag_device">%1$s · Android %2$s (API %3$d)</string>
+
+    <string name="w2q_hint_qin_not_listening">ה-QIN לא עונה. פתח את W2Q ב-QIN (סטטוס \"ממתין לשעון\"), קרב עד 1–2 מטר ונסה שוב.</string>
+    <string name="w2q_hint_pairing">ההתאמה נכשלה. אשר את קוד ההתאמה בשני המכשירים (ב-QIN לחץ OK), או מחק התאמה ישנה בהגדרות הבלוטות\' ונסה שוב.</string>
+    <string name="w2q_hint_timeout">החיבור אבד. קרב את המכשירים, השאר את מסך השעון דולק ולחץ \"נסה שוב\" – ההעברה תמשיך מהנקודה שנעצרה.</string>
+    <string name="w2q_hint_storage">אין מספיק מקום במכשיר המקבל. מחק קבצים ונסה שוב.</string>
+    <string name="w2q_hint_corruption">הנתונים השתבשו בדרך. נסה שוב; אם חוזר – כבה והדלק בלוטות\' ב-QIN.</string>
+    <string name="w2q_hint_version">גרסאות האפליקציה שונות. התקן אותה גרסה בשעון וב-QIN.</string>
+    <string name="w2q_hint_bt_off">הבלוטות\' כבוי. הפעל אותו והתחבר שוב.</string>
+    <string name="w2q_hint_permission">הרשאה נדחתה. פתח הגדרות אפליקציה ← הרשאות ואשר \"מכשירים בקרבת מקום\" ו\"מדיה\".</string>
+    <string name="w2q_hint_stack">מחסנית הבלוטות\' של ה-QIN תקועה (באג ידוע ב-Android 4.4). כבה והדלק בלוטות\' או הפעל מחדש את ה-QIN.</string>
+    <string name="w2q_hint_file_changed">הקובץ השתנה בזמן השליחה (עדיין מוקלט/מסונכרן). המתן לסיום ושלח שוב.</string>
+</resources>

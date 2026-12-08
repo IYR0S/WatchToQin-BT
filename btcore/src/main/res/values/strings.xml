@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="w2q_diag_no_bt">No Bluetooth adapter on this device</string>
+    <string name="w2q_diag_bt_on">Bluetooth is on</string>
+    <string name="w2q_diag_bt_off">Bluetooth is OFF – turn it on</string>
+    <string name="w2q_diag_perm_missing">Permission missing: %1$s</string>
+    <string name="w2q_diag_perms_ok">All permissions granted</string>
+    <string name="w2q_diag_identity">This device: %1$s (%2$s)</string>
+    <string name="w2q_diag_identity_name">This device: %1$s</string>
+    <string name="w2q_diag_discoverable">Visible to nearby devices</string>
+    <string name="w2q_diag_not_discoverable">Not visible – press \"Make visible\" before the first connection</string>
+    <string name="w2q_diag_bonded">Paired devices: %1$d</string>
+    <string name="w2q_diag_discovering">Scan in progress – it slows down connections</string>
+    <string name="w2q_diag_storage">Free storage: %1$s</string>
+    <string name="w2q_diag_storage_unmounted">Storage not mounted (USB storage mode?) – files go to private app folder</string>
+    <string name="w2q_diag_power_save">Power saving is on – Bluetooth may be throttled or the app killed</string>
+    <string name="w2q_diag_battery_opt">Battery optimization active – long transfers may stop when the screen is off</string>
+    <string name="w2q_diag_device">%1$s · Android %2$s (API %3$d)</string>
+
+    <string name="w2q_hint_qin_not_listening">QIN is not answering. On the QIN open the W2Q app (status \"Waiting for watch\"), keep it within 1–2 m and retry.</string>
+    <string name="w2q_hint_pairing">Pairing failed. Accept the pairing code on BOTH devices (on QIN press OK), or remove the old pairing in Bluetooth settings and retry.</string>
+    <string name="w2q_hint_timeout">Link lost. Move the devices closer, turn off Wi‑Fi 2.4 GHz interference, keep the watch screen on and press Retry – the transfer resumes where it stopped.</string>
+    <string name="w2q_hint_storage">Not enough storage on the receiving device. Delete files and retry.</string>
+    <string name="w2q_hint_corruption">Data was corrupted on the link. Retry; if it repeats, turn Bluetooth off/on on the QIN.</string>
+    <string name="w2q_hint_version">The apps are different versions. Install the same release on the watch and on the QIN.</string>
+    <string name="w2q_hint_bt_off">Bluetooth is off. Turn it on and connect again.</string>
+    <string name="w2q_hint_permission">A permission was denied. Open app settings → Permissions and allow Nearby devices / Bluetooth and Media.</string>
+    <string name="w2q_hint_stack">The QIN Bluetooth stack is stuck (known Android 4.4 bug). Turn Bluetooth off and on, or reboot the QIN.</string>
+    <string name="w2q_hint_file_changed">The file changed during sending (still recording/syncing). Wait until it is finished and send again.</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">W2Q Transfer</string>
+    <string name="state_idle">Not connected</string>
+    <string name="state_connecting">Connecting…</string>
+    <string name="state_connected">Connected: %1$s</string>
+    <string name="state_bt_off">Bluetooth is OFF</string>
+    <string name="state_error">Connection failed</string>
+
+    <string name="btn_grant_perms">Grant permissions</string>
+    <string name="btn_reconnect_qin">Reconnect QIN</string>
+    <string name="btn_find_qin">Find QIN</string>
+    <string name="btn_disconnect">Disconnect</string>
+    <string name="btn_send_photos">Send photos</string>
+    <string name="btn_send_audio">Send audio</string>
+    <string name="btn_transfers">Transfers</string>
+    <string name="btn_transfers_n">Transfers (%1$d)</string>
+    <string name="btn_diagnostics">Diagnostics</string>
+    <string name="btn_retry_failed">Retry failed (%1$d)</string>
+
+    <string name="scanning_qin">Scanning for QIN…</string>
+    <string name="pick_device_title">Select QIN</string>
+    <string name="no_devices_tip">On QIN open W2Q and press \"1 · Make visible\"</string>
+    <string name="pick_photos_title">Photos</string>
+    <string name="pick_audio_title">Audio</string>
+    <string name="pick_empty">No files found</string>
+    <string name="no_transfers">No transfers yet</string>
+</resources>

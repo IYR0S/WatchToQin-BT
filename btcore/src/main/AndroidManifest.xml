@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Permissions are declared by each app, because the Wear OS (API 30+) and KitKat (API 19)
+         permission models are completely different. -->
+</manifest>

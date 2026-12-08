@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">העברת W2Q</string>
+    <string name="state_idle">לא מחובר</string>
+    <string name="state_connecting">מתחבר…</string>
+    <string name="state_connected">מחובר: %1$s</string>
+    <string name="state_bt_off">בלוטות\' כבוי</string>
+    <string name="state_error">החיבור נכשל</string>
+
+    <string name="btn_grant_perms">אשר הרשאות</string>
+    <string name="btn_reconnect_qin">התחבר שוב ל-QIN</string>
+    <string name="btn_find_qin">חפש QIN</string>
+    <string name="btn_disconnect">נתק</string>
+    <string name="btn_send_photos">שלח תמונות</string>
+    <string name="btn_send_audio">שלח אודיו</string>
+    <string name="btn_transfers">העברות</string>
+    <string name="btn_transfers_n">העברות (%1$d)</string>
+    <string name="btn_diagnostics">אבחון תקלות</string>
+    <string name="btn_retry_failed">נסה שוב (%1$d)</string>
+
+    <string name="scanning_qin">סורק אחר QIN…</string>
+    <string name="pick_device_title">בחר QIN</string>
+    <string name="no_devices_tip">פתח W2Q ב-QIN ולחץ \"1 · הפוך לגלוי\"</string>
+    <string name="pick_photos_title">תמונות</string>
+    <string name="pick_audio_title">אודיו</string>
+    <string name="pick_empty">לא נמצאו קבצים</string>
+    <string name="no_transfers">אין העברות עדיין</string>
+</resources>

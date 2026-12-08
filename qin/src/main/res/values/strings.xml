@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">W2Q Transfer</string>
+    <string name="state_idle">Idle</string>
+    <string name="state_listening">Waiting for watch…</string>
+    <string name="state_connecting">Connecting…</string>
+    <string name="state_connected">Connected: %1$s</string>
+    <string name="state_bt_off">Bluetooth is OFF</string>
+    <string name="state_error">Connection issue</string>
+    <string name="active_transfers">%1$d active</string>
+
+    <string name="btn_discoverable">1 · Make visible (5 min)</string>
+    <string name="btn_send_photos">2 · Send photos to watch</string>
+    <string name="btn_send_audio">3 · Send audio to watch</string>
+    <string name="btn_received">4 · Received files</string>
+    <string name="btn_diagnostics">5 · Diagnostics &amp; log</string>
+    <string name="btn_retry_failed">Retry failed</string>
+    <string name="btn_retry_failed_n">Retry failed (%1$d)</string>
+    <string name="btn_stop">Stop service &amp; exit</string>
+
+    <string name="section_transfers">Transfers (OK to cancel active):</string>
+    <string name="no_transfers">No transfers yet</string>
+    <string name="status_queued">Queued</string>
+    <string name="need_watch_connected">Connect from the watch first</string>
+    <string name="retrying_count">Retrying %1$d…</string>
+
+    <string name="pick_photos_title">Select photo to send</string>
+    <string name="pick_audio_title">Select audio to send</string>
+    <string name="pick_empty">No matching files found on device</string>
+    <string name="queued_to_send">Queued: %1$s</string>
+
+    <string name="received_title">Received files</string>
+    <string name="received_empty">No files received yet</string>
+    <string name="no_viewer_for">No app on QIN can open %1$s</string>
+    <string name="format_warning">⚠ Format (HEIC/Opus/AVIF) may not play on Android 4.4</string>
+
+    <string name="diag_title">Diagnostics</string>
+    <string name="diag_log_header">Recent events:</string>
+</resources>

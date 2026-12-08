@@ -1,0 +1,39 @@
+name: Build Watch & QIN APKs
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Run protocol unit tests
+        run: ./gradlew :protocol:test --no-daemon
+
+      - name: Build QIN (Android 4.4.4) and Watch (Wear OS 5) debug APKs
+        run: ./gradlew :qin:assembleDebug :watch:assembleDebug --no-daemon
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: W2Q-QIN-Android4.4-debug
+          path: qin/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: W2Q-Watch-WearOS-debug
+          path: watch/build/outputs/apk/debug/*.apk
+          if-no-files-found: error

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- values-iw for Android 4.4 Hebrew resolution -->
+<resources>
+    <string name="app_name">העברת W2Q</string>
+    <string name="state_idle">לא פעיל</string>
+    <string name="state_listening">ממתין לשעון…</string>
+    <string name="state_connecting">מתחבר…</string>
+    <string name="state_connected">מחובר: %1$s</string>
+    <string name="state_bt_off">הבלוטות\' כבוי</string>
+    <string name="state_error">שגיאת חיבור</string>
+    <string name="active_transfers">%1$d פעילים</string>
+
+    <string name="btn_discoverable">1 · הפוך לגלוי (5 דק\')</string>
+    <string name="btn_send_photos">2 · שלח תמונות לשעון</string>
+    <string name="btn_send_audio">3 · שלח אודיו לשעון</string>
+    <string name="btn_received">4 · קבצים שהתקבלו</string>
+    <string name="btn_diagnostics">5 · אבחון תקלות ויומן</string>
+    <string name="btn_retry_failed">נסה שוב שנכשלו</string>
+    <string name="btn_retry_failed_n">נסה שוב שנכשלו (%1$d)</string>
+    <string name="btn_stop">עצור שירות וצא</string>
+
+    <string name="section_transfers">העברות (OK לביטול פעילה):</string>
+    <string name="no_transfers">אין העברות עדיין</string>
+    <string name="status_queued">בתור</string>
+    <string name="need_watch_connected">חבר קודם מהשעון</string>
+    <string name="retrying_count">מנסה שוב %1$d…</string>
+
+    <string name="pick_photos_title">בחר תמונה לשליחה</string>
+    <string name="pick_audio_title">בחר אודיו לשליחה</string>
+    <string name="pick_empty">לא נמצאו קבצים במכשיר</string>
+    <string name="queued_to_send">נוסף לתור: %1$s</string>
+
+    <string name="received_title">קבצים שהתקבלו</string>
+    <string name="received_empty">עדיין לא התקבלו קבצים</string>
+    <string name="no_viewer_for">אין ב-QIN אפליקציה לפתיחת %1$s</string>
+    <string name="format_warning">⚠ פורמט (HEIC/Opus/AVIF) עלול לא להיפתח ב-Android 4.4</string>
+
+    <string name="diag_title">אבחון תקלות</string>
+    <string name="diag_log_header">אירועים אחרונים:</string>
+</resources>
